@@ -4,7 +4,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="13.6.5" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.0" />
     <PackageVersion Include="MessagePack" Version="2.5.307" />
     <!-- The Heliograph engine, its REST API and its workbench, as any site gets them. Prereleases until 0.1.0. -->
     <PackageVersion Include="Heliograph" Version="0.1.0-alpha.11" />
