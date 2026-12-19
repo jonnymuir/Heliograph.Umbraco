@@ -6,6 +6,9 @@
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="Aspire.Hosting.AppHost" Version="13.6.5" />
     <PackageVersion Include="MessagePack" Version="2.5.307" />
+    <!-- Transitive security floors (GHSA-jhxf-6qff-p2jg, GHSA-fq9x-gv3c-8fxr, GHSA-47j5-f64q-w7xc); see where each is referenced. -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Identity.Core" Version="10.0.16" />
     <!-- The Heliograph engine, its REST API and its workbench, as any site gets them. Prereleases until 0.1.0. -->
     <PackageVersion Include="Heliograph" Version="0.1.0-alpha.11" />
     <PackageVersion Include="Heliograph.Api" Version="0.1.0-alpha.11" />

@@ -29,6 +29,10 @@
     <PackageReference Include="Umbraco.Cms.Api.Management" />
     <PackageReference Include="Umbraco.Cms.Core" />
     <PackageReference Include="Umbraco.Cms.Web.Common" />
+    <!-- Floor for a transitive dependency (via Microsoft.IdentityModel.Tokens, from OpenIddict/Umbraco): 10.0.15 and
+         below carry GHSA-jhxf-6qff-p2jg (published 2026-12-10); no Umbraco 17.x release resolves 10.0.16 yet.
+         Not PrivateAssets, so sites installing the package resolve the patched version too. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
   </ItemGroup>
 
   <ItemGroup>
