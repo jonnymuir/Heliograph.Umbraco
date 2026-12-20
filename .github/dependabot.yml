@@ -72,6 +72,13 @@ updates:
       # tested move, as in Wayfinder.Umbraco; minor and patch updates within it still flow.
       - dependency-name: "Umbraco.Cms*"
         update-types: ["version-update:semver-major"]
+      # The reference app's direct Wayfinder references must match what its Wayfinder.Umbraco.Starter was
+      # built against. Wayfinder is 0.x, so a newer minor breaks Wayfinder.Umbraco at runtime
+      # (MissingMethodException). They move by hand, together with a Wayfinder.Umbraco release built on them.
+      - dependency-name: "Wayfinder"
+      - dependency-name: "Wayfinder.Engine*"
+      - dependency-name: "Wayfinder.Editor"
+      - dependency-name: "Wayfinder.Rendering*"
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
