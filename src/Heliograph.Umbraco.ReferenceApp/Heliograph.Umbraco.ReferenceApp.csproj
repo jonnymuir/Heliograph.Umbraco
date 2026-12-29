@@ -17,6 +17,9 @@
          gets 0.28, which lets a support-system call give the correspondence's key as a fixed value. -->
     <PackageReference Include="Wayfinder.Umbraco.Starter" />
     <PackageReference Include="Wayfinder.Engine" />
+    <!-- Floor for a transitive dependency (via Wayfinder): versions below 18.1.2 carry
+         GHSA-r5w3-c3gf-w53h. Drop once Wayfinder no longer resolves an affected version. -->
+    <PackageReference Include="YamlDotNet" />
     <!-- Heliograph's own route to PDF, in .NET alone, so the decision letter is attached to its email as a PDF anywhere. -->
     <PackageReference Include="Heliograph.Pdf" />
   </ItemGroup>
